@@ -1,0 +1,923 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 300;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar */
+.top-nav {
+    background-color: #e8e8e8;
+    padding: 20px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+}
+
+.nav-left .name-year {
+    font-size: 14px;
+    line-height: 1.4;
+    text-transform: lowercase;
+}
+
+.nav-left .name {
+    font-weight: 400;
+}
+
+.nav-left .year {
+    font-weight: 300;
+}
+
+.nav-right {
+    gap: 15px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: lowercase;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #555;
+}
+
+.nav-divider {
+    color: #999;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background-image: url('../assets/ background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+}
+
+.portfolio-title {
+    font-family: 'Slackey', sans-serif;
+    font-size: 128px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-name-year {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-weight: 300;
+    text-transform: lowercase;
+    line-height: 1.6;
+    letter-spacing: 0.05em;
+}
+
+.hero-name {
+    margin-bottom: 5px;
+}
+
+.hero-year {
+    font-weight: 300;
+}
+
+/* About Me Section */
+.about-section {
+    min-height: 100vh;
+    background-image: url('../assets/aboutme-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 120px 40px 80px;
+}
+
+.about-title {
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.about-image-col {
+    margin-bottom: 0;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.about-content-col {
+    padding-left: 40px;
+}
+
+@media (max-width: 768px) {
+    .about-image {
+        max-width: 250px;
+        margin: 0 auto 30px;
+        display: block;
+    }
+    
+    .about-content-col {
+        padding-left: 0;
+    }
+}
+
+.about-content {
+    text-align: left;
+    color: #000;
+}
+
+.about-text {
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1.6;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+.contact-heading {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    letter-spacing: 0%;
+    color: #000;
+}
+
+.contact-email {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0%;
+    color: #000;
+    margin: 0;
+}
+
+.contact-email a {
+    color: #000;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.contact-email a:hover {
+    color: #333;
+}
+
+/* Contact Section */
+.contact-section {
+    min-height: 100vh;
+    background-image: url('../assets/aboutme-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 120px 40px 80px;
+}
+
+.contact-section-title {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 400;
+    color: #000;
+    text-transform: lowercase;
+    margin-bottom: 40px;
+}
+
+.contact-content {
+    color: #000;
+}
+
+.contact-section-text {
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1.6;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.contact-section-email {
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1.6;
+    letter-spacing: 0%;
+}
+
+.contact-section-email a {
+    color: #000;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.contact-section-email a:hover {
+    color: #333;
+}
+
+/* Work Section */
+.work-section {
+    background-color: #92BED0;
+    padding: 100px 40px;
+}
+
+.work-subsection {
+    min-height: 100vh;
+    position: relative;
+    margin-bottom: 80px;
+    padding: 60px 20px;
+}
+
+.work-subsection:last-child {
+    margin-bottom: 0;
+}
+
+.work-title {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    color: #000;
+    text-transform: lowercase;
+    position: absolute;
+    z-index: 10;
+    text-shadow: 
+        -1px -1px 0 #fff,
+        1px -1px 0 #fff,
+        -1px 1px 0 #fff,
+        1px 1px 0 #fff;
+}
+
+.painting-title {
+    top: 40px;
+    left: 40px;
+    transform: rotate(-5deg);
+}
+
+.photography-title {
+    top: 40px;
+    right: 40px;
+    transform: rotate(8deg);
+}
+
+.logos-title {
+    top: 40px;
+    left: 40px;
+    transform: rotate(-3deg);
+}
+
+.printmaking-title {
+    top: 40px;
+    right: 40px;
+    transform: rotate(5deg);
+}
+
+.collage-container {
+    position: relative;
+    width: 100%;
+    min-height: 80vh;
+    margin-top: 100px;
+}
+
+/* Artwork Items - Painting and Illustration */
+.artwork-item,
+.photo-item,
+.design-item {
+    position: absolute;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    display: block;
+    overflow: hidden;
+}
+
+.artwork-item:hover,
+.photo-item:hover,
+.design-item:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    z-index: 100 !important;
+}
+
+.artwork-item img,
+.photo-item img,
+.design-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.artwork-placeholder,
+.photo-placeholder,
+.design-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    color: #999;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Painting and Illustration Layout */
+.artwork-1 {
+    width: 280px;
+    height: 200px;
+    top: 10%;
+    left: 5%;
+    transform: rotate(-8deg);
+}
+
+.artwork-2 {
+    width: 320px;
+    height: 240px;
+    top: 5%;
+    right: 8%;
+    transform: rotate(12deg);
+}
+
+.artwork-3 {
+    width: 300px;
+    height: 400px;
+    top: 25%;
+    left: 15%;
+    transform: rotate(5deg);
+}
+
+.artwork-4 {
+    width: 350px;
+    height: 450px;
+    top: 20%;
+    left: 45%;
+    transform: rotate(-10deg);
+}
+
+.artwork-5 {
+    width: 300px;
+    height: 380px;
+    top: 35%;
+    right: 10%;
+    transform: rotate(7deg);
+}
+
+.artwork-6 {
+    width: 320px;
+    height: 220px;
+    top: 60%;
+    left: 20%;
+    transform: rotate(-5deg);
+}
+
+/* Photography Layout */
+.photo-1 {
+    width: 300px;
+    height: 400px;
+    top: 5%;
+    left: 8%;
+    transform: rotate(-12deg);
+}
+
+.photo-2 {
+    width: 280px;
+    height: 350px;
+    top: 15%;
+    right: 12%;
+    transform: rotate(10deg);
+}
+
+.photo-3 {
+    width: 320px;
+    height: 240px;
+    top: 30%;
+    left: 20%;
+    transform: rotate(8deg);
+}
+
+.photo-4 {
+    width: 280px;
+    height: 380px;
+    top: 25%;
+    left: 50%;
+    transform: rotate(-6deg);
+}
+
+.photo-5 {
+    width: 300px;
+    height: 400px;
+    top: 40%;
+    right: 8%;
+    transform: rotate(5deg);
+}
+
+/* Logos and Miscellaneous Layout */
+.design-item {
+    background: #fafafa;
+}
+
+.design-1 {
+    width: 300px;
+    height: 250px;
+    top: 10%;
+    left: 10%;
+    transform: rotate(-7deg);
+}
+
+.design-2 {
+    width: 280px;
+    height: 220px;
+    top: 8%;
+    right: 15%;
+    transform: rotate(9deg);
+}
+
+.design-3 {
+    width: 320px;
+    height: 280px;
+    top: 25%;
+    left: 25%;
+    transform: rotate(-5deg);
+}
+
+.design-4 {
+    width: 300px;
+    height: 300px;
+    top: 20%;
+    left: 55%;
+    transform: rotate(6deg);
+}
+
+.design-5 {
+    width: 280px;
+    height: 240px;
+    top: 45%;
+    right: 12%;
+    transform: rotate(-8deg);
+}
+
+.design-6 {
+    width: 320px;
+    height: 260px;
+    top: 50%;
+    left: 18%;
+    transform: rotate(4deg);
+}
+
+/* Printmaking Layout */
+.printmaking-1 {
+    width: 300px;
+    height: 400px;
+    top: 5%;
+    left: 8%;
+    transform: rotate(-10deg);
+}
+
+.printmaking-2 {
+    width: 280px;
+    height: 350px;
+    top: 10%;
+    right: 12%;
+    transform: rotate(8deg);
+}
+
+.printmaking-3 {
+    width: 320px;
+    height: 240px;
+    top: 25%;
+    left: 20%;
+    transform: rotate(-6deg);
+}
+
+.printmaking-4 {
+    width: 290px;
+    height: 380px;
+    top: 20%;
+    left: 50%;
+    transform: rotate(7deg);
+}
+
+.printmaking-5 {
+    width: 310px;
+    height: 420px;
+    top: 40%;
+    right: 8%;
+    transform: rotate(-5deg);
+}
+
+.printmaking-6 {
+    width: 300px;
+    height: 360px;
+    top: 50%;
+    left: 12%;
+    transform: rotate(6deg);
+}
+
+.printmaking-7 {
+    width: 280px;
+    height: 320px;
+    top: 60%;
+    right: 18%;
+    transform: rotate(-8deg);
+}
+
+.printmaking-8 {
+    width: 310px;
+    height: 280px;
+    top: 65%;
+    left: 42%;
+    transform: rotate(4deg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .top-nav {
+        padding: 15px 20px;
+    }
+    
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .nav-right {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+    }
+    
+    .nav-divider {
+        display: none;
+    }
+    
+    .hero-section {
+        padding-top: 120px;
+    }
+    
+    .portfolio-title {
+        font-size: clamp(3rem, 8vw, 128px);
+    }
+    
+    .hero-name-year {
+        font-size: 1.2rem;
+    }
+    
+    .about-section {
+        padding: 100px 20px 60px;
+    }
+    
+    .about-title {
+        font-size: 48px;
+        text-align: left;
+        margin-bottom: 30px;
+    }
+    
+    .about-content-col {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+    
+    .about-image-col {
+        margin-bottom: 0;
+    }
+    
+    .about-text,
+    .contact-heading,
+    .contact-email {
+        font-size: 18px;
+    }
+    
+    .work-section {
+        padding: 80px 20px;
+    }
+    
+    .work-subsection {
+        min-height: auto;
+        padding: 40px 10px;
+        margin-bottom: 60px;
+    }
+    
+    .contact-section {
+        padding: 100px 20px 60px;
+    }
+    
+    .contact-section-text,
+    .contact-section-email {
+        font-size: 18px;
+    }
+    
+    .work-title {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        transform: none;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    .collage-container {
+        margin-top: 30px;
+        min-height: auto;
+        height: auto;
+        position: relative;
+    }
+    
+    .artwork-item,
+    .photo-item,
+    .design-item {
+        position: relative;
+        width: 100% !important;
+        height: auto !important;
+        max-width: 400px;
+        margin: 20px auto;
+        transform: none !important;
+    }
+    
+    .artwork-placeholder,
+    .photo-placeholder,
+    .design-placeholder {
+        min-height: 250px;
+    }
+}
+
+/* Gallery Pages Styles */
+.painting-gallery,
+.photography-gallery,
+.logos-gallery {
+    background-color: #92BED0;
+    min-height: 100vh;
+    padding: 100px 40px 80px;
+}
+
+.gallery-header {
+    margin-bottom: 60px;
+}
+
+.gallery-header h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    color: #000;
+    text-transform: lowercase;
+    margin-bottom: 20px;
+}
+
+.gallery-header a {
+    color: #000;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    text-transform: lowercase;
+}
+
+.gallery-header a:hover {
+    text-decoration: underline;
+}
+
+.gallery-grid {
+    gap: 40px;
+}
+
+.gallery-row {
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.gallery-item {
+    margin-bottom: 0;
+}
+
+.gallery-item img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img.full-width-image {
+    max-width: 100%;
+    width: 100%;
+}
+
+.sherni-item {
+    margin-top: -160px;
+}
+
+.gallery-text {
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-text p {
+    margin: 0;
+}
+
+.painting-heading {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 20px;
+    text-transform: lowercase;
+}
+
+.gallery-item img + .painting-heading {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.gallery-item .painting-heading:not(:first-child) {
+    margin-top: 0;
+}
+
+/* Printmaking Collage */
+.printmaking-collage {
+    margin: 40px 0;
+}
+
+.collage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto auto 1fr;
+    gap: 20px;
+    position: relative;
+    align-items: start;
+}
+
+.collage-item {
+    position: relative;
+}
+
+.collage-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.collage-top-left {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.collage-top-right {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.collage-middle-left {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: -400px;
+}
+
+.collage-middle-right {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.collage-bottom-left {
+    grid-column: 1;
+    grid-row: 3;
+    align-self: start;
+}
+
+.collage-bottom-right {
+    grid-column: 2;
+    grid-row: 3;
+    margin-top: -420px;
+    align-self: end;
+}
+
+@media (max-width: 768px) {
+    .painting-gallery,
+    .photography-gallery,
+    .logos-gallery {
+        padding: 80px 20px 60px;
+    }
+
+    .gallery-grid {
+        gap: 30px;
+    }
+
+    .gallery-item {
+        margin-bottom: 30px;
+    }
+
+    .collage-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+
+    .collage-top-left,
+    .collage-top-right,
+    .collage-middle-left,
+    .collage-middle-right,
+    .collage-bottom-left,
+    .collage-bottom-right {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-right {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    .portfolio-title {
+        font-size: 3rem;
+    }
+    
+    .about-container {
+        max-width: 95%;
+    }
+    
+    .about-title {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+    
+    .work-section {
+        padding: 60px 15px;
+    }
+}
